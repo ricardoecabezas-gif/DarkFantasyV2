@@ -1,0 +1,33 @@
+{
+ "name": "darkrealm:castle/start",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "darkrealm:castle",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 3,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "darkrealm:castle_crimson",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 3,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "darkrealm:castle_ruined",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

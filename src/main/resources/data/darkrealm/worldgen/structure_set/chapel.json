@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "darkrealm:chapel",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 38,
+  "separation": 12,
+  "salt": 5550127
+ }
+}

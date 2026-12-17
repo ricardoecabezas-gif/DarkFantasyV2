@@ -1,0 +1,10 @@
+{
+ "type": "forge:add_spawns",
+ "biomes": "#darkrealm:kingdom_lands",
+ "spawners": {
+  "type": "minecraft:horse",
+  "weight": 10,
+  "minCount": 2,
+  "maxCount": 4
+ }
+}

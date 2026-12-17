@@ -1,0 +1,12 @@
+{
+ "values": [
+  "minecraft:plains",
+  "minecraft:meadow",
+  "minecraft:forest",
+  "minecraft:birch_forest",
+  "minecraft:taiga",
+  "minecraft:savanna",
+  "minecraft:windswept_hills",
+  "minecraft:sunflower_plains"
+ ]
+}

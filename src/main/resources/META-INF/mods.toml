@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="darkrealm"
+version="${mod_version}"
+displayName="Dark Realm - Reinos Oscuros"
+description='''
+Dark fantasy medieval: castillos (normal, carmesí y Ciudadela Caída), atalayas, capillas malditas y el
+Castillo de Hielo en Ruinas con el jefe Rey Helado. Reyes, reinas, princesas y caballeros con rutinas,
+memoria y diálogos según la hora; misiones del Mago Errante, la flor de la princesa, invasiones a los reinos,
+lunas de sangre con iluminación roja y un dragón que cruza el cielo.
+'''
+
+[[dependencies.darkrealm]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.darkrealm]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

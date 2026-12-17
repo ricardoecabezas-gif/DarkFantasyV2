@@ -1,0 +1,10 @@
+{
+ "type": "forge:add_spawns",
+ "biomes": "#darkrealm:kingdom_lands",
+ "spawners": {
+  "type": "darkrealm:royal_knight",
+  "weight": 6,
+  "minCount": 1,
+  "maxCount": 2
+ }
+}
